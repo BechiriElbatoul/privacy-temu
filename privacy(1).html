@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Temu by Mery</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f7f8fa;
+      color: #1c1e21;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 780px;
+      margin: 48px auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 48px 56px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+    h1 { font-size: 26px; font-weight: 800; margin-bottom: 4px; }
+    h1 span { font-size: 20px; font-weight: 600; color: #6b7280; display: block; margin-top: 2px; }
+    .subtitle { color: #6b7280; font-size: 13px; margin-bottom: 36px; margin-top: 6px; }
+    h2 {
+      font-size: 15px; font-weight: 700; margin: 32px 0 8px; color: #111;
+      border-left: 3px solid #0095f6; padding-left: 10px;
+    }
+    p  { font-size: 14px; color: #374151; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    li { font-size: 14px; color: #374151; margin-bottom: 5px; }
+    a  { color: #0095f6; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .divider { height: 1px; background: #e5e7eb; margin: 28px 0; }
+    .fr {
+      background: #f9fafb;
+      border-left: 3px solid #e5e7eb;
+      padding: 10px 14px;
+      border-radius: 0 6px 6px 0;
+      margin-top: 10px;
+      font-size: 13px;
+      color: #6b7280;
+    }
+    .fr p, .fr li { font-size: 13px; color: #6b7280; margin-bottom: 4px; }
+    .fr ul { margin-bottom: 0; }
+    .tag {
+      display: inline-block;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      letter-spacing: 0.4px;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-size: 12px;
+      color: #374151;
+    }
+    .footer { font-size: 12px; color: #9ca3af; text-align: center; margin-top: 40px; }
+    @media (max-width: 600px) {
+      .container { margin: 0; border-radius: 0; padding: 32px 20px; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <h1>Privacy Policy
+    <span>Politique de Confidentialité</span>
+  </h1>
+  <p class="subtitle">Temu by Mery &nbsp;·&nbsp; Last updated / Dernière mise à jour : June 2026</p>
+
+  <p>
+    This Privacy Policy describes how <strong>Temu by Mery</strong> ("we", "our service") collects,
+    uses, and protects the personal information of users who interact with our Instagram Direct Message
+    automation service. This service uses Meta's <code>instagram_business_manage_messages</code> permission
+    to receive and send messages via the Instagram API.
+  </p>
+
+  <div class="fr">
+    <p>
+      Cette politique décrit comment <strong>Temu by Mery</strong> collecte, utilise et protège les
+      informations personnelles des utilisateurs interagissant avec notre bot Instagram Direct.
+      Le service utilise la permission <code>instagram_business_manage_messages</code> de l'API Instagram de Meta.
+    </p>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2>1. Information We Collect</h2>
+  <p>When you use our service via Instagram Direct, we collect only:</p>
+  <ul>
+    <li>Your Instagram user ID (provided automatically by Meta)</li>
+    <li>Messages you send (product cart links, questions)</li>
+    <li>Your delivery details: full name, phone number, wilaya, delivery type</li>
+    <li>Payment proof screenshots you send in the conversation</li>
+  </ul>
+  <p>No data is collected outside of a conversation you initiate. We do not collect data from users who have not messaged our account.</p>
+
+  <div class="fr">
+    <p>Nous collectons uniquement : identifiant Instagram, messages envoyés (liens panier, questions),
+    informations de livraison (nom, téléphone, wilaya), et preuves de paiement.
+    Aucune donnée n'est collectée en dehors d'une interaction initiée par vous.</p>
+  </div>
+
+  <h2>2. How We Use Your Information</h2>
+  <p>Information collected is used exclusively to:</p>
+  <ul>
+    <li>Process and track your Temu / Shein orders</li>
+    <li>Confirm your order and coordinate delivery</li>
+    <li>Calculate pricing and send you an order summary</li>
+  </ul>
+  <p>We do not sell, rent, or share your data with any third party.</p>
+
+  <div class="fr">
+    <p>Les données sont utilisées exclusivement pour traiter vos commandes, confirmer la livraison
+    et calculer les prix. Nous ne vendons, ne louons et ne partageons pas vos données avec des tiers.</p>
+  </div>
+
+  <h2>3. How Our Automation Works (Data Minimization)</h2>
+  <span class="tag">TECHNICAL NOTE FOR REVIEWERS</span>
+  <p>
+    Our service does <strong>not</strong> use a general-purpose AI chatbot. The conversation flow is
+    controlled by a strict, deterministic <strong>Finite State Machine (FSM)</strong> written in Python.
+    The AI component (Gemini 2.5 Flash) is only invoked for specific, narrow NLP tasks — such as
+    extracting a wilaya name from free text — and receives <strong>zero conversation history</strong>.
+    Each AI call uses a task-specific prompt with no access to prior messages.
+  </p>
+  <p>
+    This architecture means the AI never has access to your full conversation, payment data, or
+    delivery details. Data minimization is enforced structurally, not just by policy.
+  </p>
+
+  <div class="fr">
+    <p>
+      Notre service n'utilise pas un chatbot IA général. Le flux de conversation est contrôlé par
+      une machine à états finis (FSM) déterministe en Python. L'IA n'est utilisée que pour des
+      tâches NLP précises (ex. extraction de wilaya) et ne reçoit aucun historique de conversation.
+      La minimisation des données est garantie structurellement.
+    </p>
+  </div>
+
+  <h2>4. Data Storage and Security</h2>
+  <p>
+    Your data is stored on a secure cloud server accessible only to the service administrator.
+    All communications are encrypted via HTTPS.
+  </p>
+  <p>
+    We retain your data for the duration necessary to fulfill your order, and for a maximum of
+    12 months after your last interaction, unless you request earlier deletion.
+  </p>
+
+  <div class="fr">
+    <p>
+      Les données sont stockées sur un serveur cloud sécurisé, accessible uniquement à l'administrateur.
+      Durée de conservation : le temps nécessaire au traitement de la commande, 12 mois maximum
+      après la dernière interaction, sauf demande de suppression anticipée.
+    </p>
+  </div>
+
+  <h2>5. Data Deletion</h2>
+  <p>
+    You may request deletion of all your personal data at any time by sending any of the
+    following messages directly in the Instagram DM conversation:
+  </p>
+  <ul>
+    <li><strong>"supprimer mes données"</strong></li>
+    <li><strong>"delete my data"</strong></li>
+    <li><strong>"احذف بياناتي"</strong></li>
+  </ul>
+  <p>
+    Deletion is <strong>immediate</strong>. The bot will confirm in the same conversation, and all
+    personal data (name, phone number, address, payment proof) will be permanently erased from our
+    database. No backup copy is retained.
+  </p>
+
+  <div class="fr">
+    <p>
+      Envoyez <strong>« supprimer mes données »</strong>, <strong>"delete my data"</strong> ou
+      <strong>« احذف بياناتي »</strong> en message direct pour demander la suppression immédiate
+      de toutes vos données. Le bot confirme dans la même conversation. Toutes les données personnelles
+      (nom, téléphone, adresse, preuve de paiement) sont effacées définitivement de notre base de données.
+    </p>
+  </div>
+
+  <h2>6. Meta Platform Compliance</h2>
+  <p>
+    This application uses the Instagram Graph API under Meta's platform terms. We comply with
+    Meta's <a href="https://developers.facebook.com/terms/" target="_blank" rel="noopener">Platform Terms</a>
+    and <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Privacy Policy</a>.
+    We only request the permissions required for this service
+    (<code>instagram_business_basic</code>, <code>instagram_business_manage_messages</code>)
+    and do not use them for any purpose beyond order processing.
+  </p>
+  <p>
+    The bot only sends messages in direct response to a message received from the same user,
+    within Meta's standard messaging window. No promotional or unsolicited messages are sent.
+  </p>
+
+  <div class="fr">
+    <p>
+      Notre application respecte les Conditions d'utilisation de la plateforme Meta et sa politique
+      de confidentialité. Nous n'utilisons que les permissions nécessaires au fonctionnement du service
+      et n'envoyons jamais de messages promotionnels non sollicités.
+    </p>
+  </div>
+
+  <h2>7. Contact</h2>
+  <p>
+    For any question about this policy or to exercise your rights, contact us via Instagram Direct
+    or at: <a href="mailto:batoul2520@gmail.com">batoul2520@gmail.com</a>
+  </p>
+
+  <div class="fr">
+    <p>
+      Pour toute question, contactez-nous par message direct Instagram ou à :
+      <a href="mailto:batoul2520@gmail.com">batoul2520@gmail.com</a>
+    </p>
+  </div>
+
+  <div class="divider"></div>
+  <p class="footer">© 2026 Temu by Mery. All rights reserved. / Tous droits réservés.</p>
+
+</div>
+</body>
+</html>
